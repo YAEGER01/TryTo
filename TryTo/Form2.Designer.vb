@@ -41,7 +41,7 @@ Partial Class Form2
         Label1.Name = "Label1"
         Label1.Size = New Size(418, 19)
         Label1.TabIndex = 0
-        Label1.Text = "RANKINGS OF THE MOST BOUGHT MEALS ON YOUCHEWS"
+        Label1.Text = "RANKINGS OF THE MOST BOUGHT MEALS ON YOUCHE"
         ' 
         ' DataGridViewMeals
         ' 
